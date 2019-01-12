@@ -5,7 +5,7 @@ LivenessPro支持一下三种实现方式
 * 执行命令，通过命令的返回值来确定服务的健康状态（返回0表示Pod正常）
 ```yaml
 apiVersion: v1
-kind: kind: Pod
+kind: Pod
 metadata:
   name: myapp
   labels:
@@ -47,7 +47,7 @@ kubectl get pod liveness-exec
 * 建立TCP链接服务（能正常建立TCP服务链接表示Pod正常）
 ```yaml
 apiVersion: v1
-kind:kind: Pod
+kind: Pod
 metadata:
   name: myapp
   labels:
@@ -72,7 +72,7 @@ spec:
 * HTTP Service（通过容器IP、Port、路由信息调用GET请求）
 ```yaml
 apiVersion: v1
-kind: kind: Pod
+kind: Pod
 metadata:
   name: myapp
   labels:
@@ -103,7 +103,7 @@ spec:
 
 ```
 apiVersion: v1
-kind: kind: Pod
+kind: Pod
 metadata:
   name: myapp
   labels:
