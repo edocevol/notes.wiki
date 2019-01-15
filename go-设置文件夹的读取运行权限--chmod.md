@@ -18,4 +18,3 @@ func TestChangeFileMod(t *testing.T) {
 }
 ```
 
-![结果](https://cdn.wanqing520.cn/blog/1547536578813.png)
